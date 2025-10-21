@@ -1,0 +1,17 @@
+[package]
+name = "neural_network_macro"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+members = ["neural_macro", "neural_app"]
+
+[lib]
+proc-macro = true
+path = "neural_macro/src/lib.rs"
+
+[dependencies]
+syn = { version = "2.0", features = ["full"] }
+quote = "1.0"
+proc-macro2 = "1.0"
+rand = "0.8"

@@ -1,0 +1,12 @@
+[package]
+name = "neural_app"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "neural_app"
+path = "src/main.rs"
+
+[dependencies]
+neural_macro = { path = "../neural_macro" }
+rand = "0.8"  # For extension logic
